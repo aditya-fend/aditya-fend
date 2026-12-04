@@ -1,95 +1,77 @@
 <div align="center">
 
-![Aditya Fend](https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=32&pause=1000&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Aditya+Fend+%F0%9F%91%8B;Full+Stack+Web+Developer;Backend+%26+System+Architecture)
+# Aditya Fend
 
-**I build web applications from start to finish — database, API, frontend, and deployment.**
+**Frontend / UI Engineer** — React, TypeScript, SVG/Canvas. Remote.
 
-Computer Science student & Fullstack Software Engineer based in Grobogan, Central Java.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-aditya--fend.vercel.app-black?style=for-the-badge&logo=vercel)](https://aditya-fend.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aditya--fend-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditya-fend)
-[![GitHub](https://img.shields.io/badge/GitHub-aditya--fend-181717?style=for-the-badge&logo=github)](https://github.com/aditya-fend)
-[![Email](https://img.shields.io/badge/Email-adityafend@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:adityafend@gmail.com)
-
-🟢 **Open to Opportunities** — Full-Time
+Computer Science student based in Grobogan, Indonesia. I turn complex interfaces into precise, verifiable code — dashboards, canvas/SVG rendering, and motion — then validate it with tests.
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### 🔗 Portfolio & Contact
 
-- 🎓 Computer Science student who enjoys building web apps end-to-end
-- 💻 Strongest on the backend side — building REST APIs with **Golang**, **Python (FastAPI)**, and **Node.js**, and designing PostgreSQL / MySQL databases
-- 🧠 My latest project is **Nalar**, an AI analytics workspace for F&B distributor operations teams. Gemini only plans the query; PostgreSQL does the math, so the model never writes SQL. Built with Python, FastAPI, PostgreSQL, and Next.js.
-- 💳 **NilaiKita** is a paid learning platform for investment education. I designed and built it from scratch: the backend API in Golang, the database structure, the subscription payment flow, and the frontend. The part I enjoyed most was making payments reliable — every payment confirmation is verified with a digital signature, and a payment that arrives twice can never activate a subscription twice.
-- 🔐 In another project I worked on encrypted patient records for a hospital system, where every change is recorded in an audit log that cannot be edited
-- 🤖 I use AI coding tools every day to help me write code, track down bugs, and find solutions
-- 📝 Writing technical articles on Medium
+[![Portfolio](https://img.shields.io/badge/Portfolio-yo--ai--labs--portfolio.vercel.app-black?style=for-the-badge)](https://yo-ai-labs-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-aditya--fend-181717?style=for-the-badge&logo=github)](https://github.com/aditya-fend)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aditya--fend-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditya-fend)
+[![Email](https://img.shields.io/badge/Email-adityafend@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:adityafend@gmail.com)
+
+🟢 **Open to remote opportunities** · Usually replies within 24 hours.
 
 ---
 
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,go,python,fastapi,postgres,mysql,solidity,tailwind,prisma,supabase,git,vercel,docker&perline=13" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,git,vercel&perline=8" alt="Tech Stack" />
 </div>
 
-| Category | Skills |
+| Focus | Tools |
 |---|---|
-| **Fullstack & Core** | Golang, Python, TypeScript, JavaScript, React & Next.js, Node.js, FastAPI, Tailwind CSS, REST API Design, Figma Slicing, OOP |
-| **Database & Backend** | PostgreSQL, MySQL, Prisma, SQLAlchemy, Database Structure Design, Query Optimization & Indexing, Data Migration, Raw SQL (tanpa ORM) |
-| **Security & Auth** | Password Hashing, Webhook Signature Verification, Data Encryption, Role-Based Access Control, Input Validation, Audit Logging |
-| **Payments & Reliability** | Idempotency Keys, Row Locking, Signed Webhooks, Subscription State Machines, Rate Limiting |
-| **Quality & Workflow** | Unit & Integration Testing, End-to-End Browser Testing, Docker & CI/CD, Agile/Scrum, Git/GitHub, Vercel & Google Cloud Run |
-| **AI & Web3** | Gemini / OpenAI API, Prompt Engineering, AI Coding Agents, Solidity, wagmi + viem, Supabase |
+| **Frontend** | React 19, TypeScript 5, Next.js 16, Tailwind CSS 4 |
+| **Rendering** | Canvas 2D, SVG, pointer interaction, reduced-motion support |
+| **Testing** | Vitest, jsdom, Playwright |
+| **Backend (light)** | Go, Supabase |
+| **Workflow** | Git/GitHub, Vercel, Figma slicing |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 1. Nalar — AI Analytics Workspace for F&B Distributors
-> An analytics workspace for operations teams at F&B distributors. You ask a business question in plain language; Gemini only turns it into a structured query plan, PostgreSQL calculates the numbers, and the screen shows the answer, a chart, and a calculation trail you can inspect. The model never writes SQL — the plan is validated and compiled into parameterized queries. Login uses Argon2id with server-side sessions, permissions are checked on every request, and every question is recorded in an audit history.
+#### yo-ai-labs-portfolio — Frontend / UI Engineer portfolio
+React 19, Next.js 16, TypeScript (strict), Tailwind CSS 4. Canvas 2D + SVG interactive lab; no animation library. One source of truth for projects, with live and repo links validated by tests.
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `TypeScript` `Tailwind CSS` `Google Gemini API` `Argon2id` `Docker` `Railway` `Neon` `Vercel`
+`React` `TypeScript` `Next.js` `Tailwind CSS` `Canvas 2D` `SVG` `Vitest`
 
-[🔴 Live Demo](https://nalar-aditya-fend.vercel.app) · `2026` · *AI Full-Stack Engineer*
-
----
-
-#### 2. NilaiKita — Platform Belajar Investasi Berlangganan
-> A paid platform for learning about investing, with three kinds of users: members, coaches, and admins. The interesting part was the payment flow — a subscription moves through statuses (trial, active, expired, cancelled) that are only confirmed through signed webhooks. Because a webhook can arrive more than once, I added an idempotency key and row locking inside a single transaction, so a duplicate delivery can never activate a subscription twice. Prices are decided on the server, never by the browser. The frontend talks to a small server layer, so the Go API and its secrets are never exposed to the browser.
-
-`Go` `chi` `pgx` `PostgreSQL` `Next.js` `TypeScript` `Tailwind CSS` `Vitest` `Playwright` `Docker` `Railway` `Neon` `Vercel`
-
-[🔴 Live Demo](https://nilai-kita-aditya-fend.vercel.app) · `2026` · *Fullstack & Backend Engineer*
+[🔴 Live Demo](https://yo-ai-labs-portfolio.vercel.app) · [💻 Source](https://github.com/aditya-fend/yo-ai-labs-portfolio) · *Frontend / UI Engineer*
 
 ---
 
-#### 3. KlinikForm SIMRS — Rekam Medis Elektronik
-> A hospital information system for a regulated healthcare domain. Form templates are versioned, so publishing a new form never changes records that were already collected. Patient details are encrypted, and every change is written to an audit log that cannot be edited, to meet Indonesia's health data regulation (Permenkes No. 24/2022). Connects to the national health system (SatuSehat FHIR R4) and BPJS VClaim.
+#### canvas-signal — Pointer-reactive Canvas 2D particle field
+React + TypeScript Canvas 2D particle field, no UI or animation libraries. Capped at 220 particles, DPR-correct backing store, ResizeObserver sizing, pointer listeners + rAF cleaned up on unmount, `prefers-reduced-motion` freezes motion.
 
-`PHP` `Laravel` `PostgreSQL` `Encryption` `Tailwind CSS` `Docker`
+`React` `TypeScript` `Canvas 2D` `Responsive`
 
-[💻 GitHub](https://github.com/aditya-fend/sim-rs) · `2026` · *Full Stack & Systems Engineer*
-
----
-
-#### 4. WorkSpace Pro — Task & Workflow Management System
-> A Kanban board that turns written requirements into developer subtasks with AI. Includes role-based access control for admins and developers, a relational database design, and a responsive interface.
-
-`Next.js` `TypeScript` `Prisma` `MySQL` `Tailwind CSS` `Gemini API`
-
-[🔴 Live Demo](https://workspace-pro-aditya-fend.vercel.app) · `2026` · *Fullstack Software Engineer*
+[💻 Source](https://github.com/aditya-fend/canvas-signal) · *Frontend / UI Engineer*
 
 ---
 
-#### 5. War Room AI — Analitik Keuangan UMKM
-> Helps small businesses see their cash situation clearly through financial analytics, document reading (OCR/CSV), and AI-based recommendations for business decisions.
+#### intent-shield — Signed policy enforcement for on-chain agents
+React + TypeScript + Three.js frontend over Next.js 16. Human intent → EIP-712 signed policy → on-chain enforcement (USDC → ETH on Base Sepolia). L1 off-chain check + L2 Solidity enforcer, audit trail in Supabase.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `OCR / CSV` `Gemini API`
+`React` `TypeScript` `Three.js` `Next.js` `Solidity` `viem` `wagmi` `Supabase`
 
-[🔴 Live Demo](https://ai-war-room-aditya-fend.vercel.app) · `2026` · *AI Full-Stack Developer*
+[💻 Source](https://github.com/aditya-fend/intent-shield) · *Frontend / UI Engineer*
+
+---
+
+#### workspace-pro — Multi-tenant Kanban task manager
+Next.js 16 + TypeScript Kanban board with RBAC (ADMIN/DEVELOPER), drag-to-move tasks, AI subtask generation via Gemini, workspace-scoped data. Custom UI components, no component-library skin.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Prisma` `NextAuth` `Gemini`
+
+[💻 Source](https://github.com/aditya-fend/workspace-pro) · *Frontend Engineer*
 
 ---
 
@@ -99,18 +81,7 @@ Computer Science student & Fullstack Software Engineer based in Grobogan, Centra
 
 ---
 
-### 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=aditya-fend&show_icons=true&theme=gotham&hide_border=true&count_private=true" height="150" alt="stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aditya-fend&layout=compact&theme=gotham&hide_border=true" height="150" alt="langs" />
-</div>
-
----
-
 ### 📬 Contact
-
-<div align="center">
 
 **Let's build something useful together.**
 
@@ -120,5 +91,3 @@ Computer Science student & Fullstack Software Engineer based in Grobogan, Centra
 [![Medium](https://img.shields.io/badge/@adityaportfolio3-000000?style=flat-square&logo=medium)](https://medium.com/@adityaportfolio3)
 
 *Usually responds within 24 hours.*
-
-</div>
