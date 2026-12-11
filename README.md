@@ -1,64 +1,125 @@
-<div align="center">
+<p align="center">
+  <a href="https://aditya-fend.vercel.app">
+    <img src="assets/hero.svg" alt="Aditya Fend — Junior Frontend Developer. React, Next.js, TypeScript. Open to remote opportunities." width="100%">
+  </a>
+</p>
 
-# Aditya Fend
-
-**Junior Frontend Developer** — React, TypeScript, Next.js. Remote.
-
-Computer Science student based in Grobogan, Indonesia. I build clear, responsive interfaces for dashboards, data-heavy lists, and workflow tools — then verify the behavior with tests.
-
-</div>
-
----
-
-### 🔗 Portfolio & Contact
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-aditya--fend.vercel.app-black?style=for-the-badge)](https://aditya-fend.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-aditya--fend-181717?style=for-the-badge&logo=github)](https://github.com/aditya-fend)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aditya--fend-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditya-fend)
-[![Email](https://img.shields.io/badge/Email-adityafend@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:adityafend@gmail.com)
-
-🟢 **Open to remote opportunities.**
+<p align="center">
+  <a href="https://aditya-fend.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-aditya--fend.vercel.app-1F6FEB?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=E6EDF3" alt="Portfolio"></a>
+  <a href="mailto:adityafend@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adityafend@gmail.com-3FB950?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack
+## 01 — About Me
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,git,vercel&perline=8" alt="Tech Stack" />
-</div>
+Computer Science student based in **Grobogan, Indonesia**, and a **Junior Frontend Developer** working with React, Next.js, and TypeScript. I build clear, responsive interfaces for dashboards, data-heavy lists, and workflow tools — then verify the behavior with tests.
 
-| Focus | Tools |
-|---|---|
-| **Frontend** | React 19, Next.js 16 (App Router, React Compiler), TypeScript 6 (strict) |
-| **Styling / UI** | Tailwind CSS 4, Base UI, shadcn, Lucide |
-| **State / Data** | URL-synced query params, Server/Client Component boundaries, synthetic fixture query layer |
-| **Testing** | Node.js test runner (21 passing unit tests) |
-| **Workflow** | pnpm, ESLint, Git/GitHub, Vercel |
+**Open to remote opportunities.**
 
 ---
 
-### 🚀 Featured Projects
+## 02 — Technology Stack
 
-#### RELAYOPS — Cold-chain logistics operations dashboard
-Frontend-only operations demo built with Next.js 16 App Router, React 19, and TypeScript (strict). Shipment tracking and management, URL-synchronized filters and list state, incident monitoring with interactive workflow demonstrations (guarded status transitions, investigation notes, owner assignment), a synthetic audit timeline, and a responsive application shell with reusable UI components. All data is synthetic; workflow actions are local-only demos with no backend persistence. 21 passing unit tests.
+<p align="center">
+  <img src="assets/stack.svg" alt="Core stack: React, Next.js, TypeScript, Tailwind CSS, Base UI, Git, Vercel" width="100%">
+</p>
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Base UI` `Lucide`
-
-[🔴 Live Demo](https://relayops-ten.vercel.app) · [💻 Source](https://github.com/aditya-fend/relayops) · *Junior Frontend Developer*
-
----
-
-### ✍️ Technical Writings
-
-- 📄 [How We Built War Room AI: Helping MSMEs See Their Cash Situation](https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e) — `AI` `Finance` · 4 min
+- **Frontend** — React 19, Next.js 16 (App Router, React Compiler), TypeScript 6 (strict)
+- **Styling / UI** — Tailwind CSS 4, Base UI, shadcn, Lucide
+- **Testing** — Node.js test runner · 21 passing unit tests
+- **Workflow** — pnpm, ESLint, Git/GitHub, Vercel
 
 ---
 
-### 📬 Contact
+## 03 — Featured Project
 
-**Let's build something useful together.**
+### RELAYOPS — Cold-chain logistics operations dashboard
 
-[![Email](https://img.shields.io/badge/adityafend@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:adityafend@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/aditya-fend)
-[![Instagram](https://img.shields.io/badge/@adtyathree-E4405F?style=flat-square&logo=instagram)](https://www.instagram.com/adtyathree)
-[![Medium](https://img.shields.io/badge/@adityaportfolio3-000000?style=flat-square&logo=medium)](https://medium.com/@adityaportfolio3)
+<p align="center">
+  <a href="https://relayops-ten.vercel.app">
+    <img src="https://raw.githubusercontent.com/aditya-fend/relayops/main/docs/screenshots/overview.png" alt="RELAYOPS overview dashboard: shipment metrics, active shipments, and incident feed" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://relayops-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-relayops--ten.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/aditya-fend/relayops"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/relayops-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
+</p>
+
+Frontend-only operations demo built with **Next.js 16 (App Router), React 19, and TypeScript (strict)**. It focuses on shipment tracking, URL-synchronized filters and list state, incident monitoring with guarded status transitions, investigation notes and owner assignment, a synthetic audit timeline, and a responsive application shell with reusable UI components.
+
+- **Shipments** — searchable/filterable list with URL-synced state
+- **Incidents** — workflow demos (status transitions, notes, owner assignment)
+- **Audit timeline** — synthetic event history for traceability
+- **Quality** — 21 passing unit tests (Node.js test runner)
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Base UI` · `Lucide`
+
+<details>
+  <summary><strong>Interaction preview (recorded from the local app)</strong></summary>
+  <br>
+  <p align="center">
+    <img src="assets/project/relayops-preview.gif" alt="Recorded interaction preview of the RELAYOPS dashboard: navigating shipments, filtering, and opening incident detail" width="100%">
+  </p>
+  <sub>Recorded locally from the running RELAYOPS app (Next.js dev server) and converted to GIF.</sub>
+</details>
+
+<sub>All data is synthetic. Workflow actions are local-only demos with no backend persistence and no real users.</sub>
+
+---
+
+## 04 — Technical Writing
+
+- [How We Built War Room AI: Helping MSMEs See Their Cash Situation](https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e) — a Gemini multi-agent case study on eliminating the MSME cash-flow blind spot.  
+  <sub>`AI` `Finance` · 4 min read</sub>
+
+---
+
+## 05 — GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/aditya-fend">
+    <img src="https://streak-stats.demolab.com?user=aditya-fend&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="GitHub contribution streak for aditya-fend" width="49%">
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-fend/aditya-fend/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-fend/aditya-fend/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation for aditya-fend" src="https://raw.githubusercontent.com/aditya-fend/aditya-fend/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
+
+<sub>Streak card is live from streak-stats.demolab.com. The contribution snake is generated from real GitHub contribution data by <code>.github/workflows/snake.yml</code> (Platane/snk) and will appear after the workflow runs once on GitHub.</sub>
+
+---
+
+## 06 — Currently Exploring
+
+- **Next.js App Router depth** — Server/Client boundaries, route-level state patterns, and React Compiler in real UI flows.
+- **Accessible component composition** — building reusable UI with Base UI / shadcn patterns and keyboard-friendly behavior.
+- **Frontend testing habits** — strengthening unit-test coverage around state, filtering, and workflow logic.
+
+---
+
+## 07 — Contact
+
+**Open to remote opportunities — let's build something useful together.**
+
+<p align="center">
+  <a href="https://github.com/aditya-fend"><img src="https://img.shields.io/badge/GITHUB-aditya--fend-3FB950?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/aditya-fend"><img src="https://img.shields.io/badge/LINKEDIN-aditya--fend-0A66C2?style=flat-square&labelColor=0D1117&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:adityafend@gmail.com"><img src="https://img.shields.io/badge/EMAIL-adityafend@gmail.com-58A6FF?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.instagram.com/adtyathree"><img src="https://img.shields.io/badge/INSTAGRAM-@adtyathree-C1355D?style=flat-square&labelColor=0D1117&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://medium.com/@adityaportfolio3"><img src="https://img.shields.io/badge/MEDIUM-@adityaportfolio3-8B949E?style=flat-square&labelColor=0D1117&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
+
+## 08 — Footer
+
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%">
+</p>
+
+<p align="center"><sub>Aditya Fend · Junior Frontend Developer · React · Next.js · TypeScript</sub></p>

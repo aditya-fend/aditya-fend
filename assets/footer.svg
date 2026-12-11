@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 72" width="960" height="72" role="img" aria-label="Footer divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1F6FEB" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#A371F7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes drift { 0% { transform: translateX(0); opacity: .25; } 50% { transform: translateX(40px); opacity: .7; } 100% { transform: translateX(0); opacity: .25; } }
+      @keyframes drift2 { 0% { transform: translateX(0); opacity: .2; } 50% { transform: translateX(-30px); opacity: .6; } 100% { transform: translateX(0); opacity: .2; } }
+      .p1 { animation: drift 6s ease-in-out infinite; }
+      .p2 { animation: drift2 7s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="960" height="72" fill="transparent"/>
+  <line x1="40" y1="36" x2="920" y2="36" stroke="url(#line)" stroke-width="1.2"/>
+  <circle class="p1" cx="320" cy="36" r="2" fill="#58A6FF"/>
+  <circle class="p2" cx="640" cy="36" r="2" fill="#A371F7"/>
+  <circle cx="480" cy="36" r="3" fill="#0D1117" stroke="#22D3EE" stroke-width="1"/>
+  <text x="480" y="58" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="10" letter-spacing="3" fill="#484F58">BUILT WITH CARE</text>
+</svg>
