@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://aditya-fend.vercel.app">
-    <img src="assets/hero.svg" alt="Aditya Fend — Junior Frontend Developer. React, Next.js, TypeScript. Open to remote opportunities." width="100%">
-  </a>
+  <img src="assets/hero.svg" alt="Animated Nix logo" width="360">
 </p>
 
 <p align="center">
@@ -13,7 +11,7 @@
 
 ## 01 — About Me
 
-Computer Science student based in **Grobogan, Indonesia**, and a **Junior Frontend Developer** working with React, Next.js, and TypeScript. I build clear, responsive interfaces for dashboards, data-heavy lists, and workflow tools — then verify the behavior with tests.
+Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indonesia**, and a **Junior Frontend Developer** working with React, Next.js, and TypeScript. I build clear, responsive interfaces for dashboards, data-heavy lists, and workflow tools — then verify the behavior with tests.
 
 **Open to remote opportunities.**
 
@@ -122,4 +120,21 @@ Frontend-only operations demo built with **Next.js 16 (App Router), React 19, an
   <img src="assets/footer.svg" alt="" width="100%">
 </p>
 
-<p align="center"><sub>Aditya Fend · Junior Frontend Developer · React · Next.js · TypeScript</sub></p>
+<div align="center">
+
+```text
+▄▄▄      ▓█████▄  ██▓▄▄▄█████▓▓██   ██▓ ▄▄▄           █████▒▓█████  ███▄    █ ▓█████▄ 
+▒████▄    ▒██▀ ██▌▓██▒▓  ██▒ ▓▒ ▒██  ██▒▒████▄       ▓██   ▒ ▓█   ▀  ██ ▀█   █ ▒██▀ ██▌
+▒██  ▀█▄  ░██   █▌▒██▒▒ ▓██░ ▒░  ▒██ ██░▒██  ▀█▄     ▒████ ░ ▒███   ▓██  ▀█ ██▒░██   █▌
+░██▄▄▄▄██ ░▓█▄   ▌░██░░ ▓██▓ ░   ░ ▐██▓░░██▄▄▄▄██    ░▓█▒  ░ ▒▓█  ▄ ▓██▒  ▐▌██▒░▓█▄   ▌
+ ▓█   ▓██▒░▒████▓ ░██░  ▒██▒ ░   ░ ██▒▓░ ▓█   ▓██▒   ░▒█░    ░▒████▒▒██░   ▓██░░▒████▓ 
+ ▒▒   ▓▒█░ ▒▒▓  ▒ ░▓    ▒ ░░      ██▒▒▒  ▒▒   ▓▒█░    ▒ ░    ░░ ▒░ ░░ ▒░   ▒ ▒  ▒▒▓  ▒ 
+  ▒   ▒▒ ░ ░ ▒  ▒  ▒ ░    ░     ▓██ ░▒░   ▒   ▒▒ ░    ░       ░ ░  ░░ ░░   ░ ▒░ ░ ▒  ▒ 
+  ░   ▒    ░ ░  ░  ▒ ░  ░       ▒ ▒ ░░    ░   ▒       ░ ░       ░      ░   ░ ░  ░ ░  ░ 
+      ░  ░   ░     ░            ░ ░           ░  ░              ░  ░         ░    ░    
+           ░                    ░ ░                                             ░      
+```
+
+</div>
+
+<p align="center"><sub>Junior Frontend Developer · React · Next.js · TypeScript</sub></p>
