@@ -2,9 +2,9 @@
 
 # Aditya Fend
 
-**Frontend / UI Engineer** — React, TypeScript, SVG/Canvas. Remote.
+**Junior Frontend Developer** — React, TypeScript, Next.js. Remote.
 
-Computer Science student based in Grobogan, Indonesia. I turn complex interfaces into precise, verifiable code — dashboards, canvas/SVG rendering, and motion — then validate it with tests.
+Computer Science student based in Grobogan, Indonesia. I turn complex interfaces into precise, verifiable code — dashboards, URL-driven state, and workflow UIs — then validate it with tests.
 
 </div>
 
@@ -24,54 +24,27 @@ Computer Science student based in Grobogan, Indonesia. I turn complex interfaces
 ### 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,git,vercel&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,git,vercel&perline=8" alt="Tech Stack" />
 </div>
 
 | Focus | Tools |
 |---|---|
-| **Frontend** | React 19, TypeScript 5, Next.js 16, Tailwind CSS 4 |
-| **Rendering** | Canvas 2D, SVG, pointer interaction, reduced-motion support |
-| **Testing** | Vitest, jsdom, Playwright |
-| **Backend (light)** | Go, Supabase |
-| **Workflow** | Git/GitHub, Vercel, Figma slicing |
+| **Frontend** | React 19, Next.js 16 (App Router, React Compiler), TypeScript 6 (strict) |
+| **Styling / UI** | Tailwind CSS 4, Base UI, shadcn, Lucide |
+| **State / Data** | URL-synced query params, Server/Client Component boundaries, synthetic fixture query layer |
+| **Testing** | Node test runner (21 unit tests), Playwright (26-test responsive QA suite) |
+| **Workflow** | pnpm, ESLint, Git/GitHub, Vercel |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### yo-ai-labs-portfolio — Frontend / UI Engineer portfolio
-React 19, Next.js 16, TypeScript (strict), Tailwind CSS 4. Canvas 2D + SVG interactive lab; no animation library. One source of truth for projects, with live and repo links validated by tests.
+#### relayops — Cold-chain logistics operations dashboard
+Next.js 16 App Router + React 19 + TypeScript (strict), Tailwind CSS 4. URL-synchronized shipment and incident lists with shareable filter state, incident workflow demo (guarded status transitions, investigation notes, owner assignment), synthetic audit timeline, and a responsive shell with skip link and mobile drawer. 21 unit tests passing; Playwright QA suite across 5 viewports.
 
-`React` `TypeScript` `Next.js` `Tailwind CSS` `Canvas 2D` `SVG` `Vitest`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Base UI` `Playwright`
 
-[🔴 Live Demo](https://yo-ai-labs-portfolio.vercel.app) · [💻 Source](https://github.com/aditya-fend/yo-ai-labs-portfolio) · *Frontend / UI Engineer*
-
----
-
-#### canvas-signal — Pointer-reactive Canvas 2D particle field
-React + TypeScript Canvas 2D particle field, no UI or animation libraries. Capped at 220 particles, DPR-correct backing store, ResizeObserver sizing, pointer listeners + rAF cleaned up on unmount, `prefers-reduced-motion` freezes motion.
-
-`React` `TypeScript` `Canvas 2D` `Responsive`
-
-[💻 Source](https://github.com/aditya-fend/canvas-signal) · *Frontend / UI Engineer*
-
----
-
-#### intent-shield — Signed policy enforcement for on-chain agents
-React + TypeScript + Three.js frontend over Next.js 16. Human intent → EIP-712 signed policy → on-chain enforcement (USDC → ETH on Base Sepolia). L1 off-chain check + L2 Solidity enforcer, audit trail in Supabase.
-
-`React` `TypeScript` `Three.js` `Next.js` `Solidity` `viem` `wagmi` `Supabase`
-
-[💻 Source](https://github.com/aditya-fend/intent-shield) · *Frontend / UI Engineer*
-
----
-
-#### workspace-pro — Multi-tenant Kanban task manager
-Next.js 16 + TypeScript Kanban board with RBAC (ADMIN/DEVELOPER), drag-to-move tasks, AI subtask generation via Gemini, workspace-scoped data. Custom UI components, no component-library skin.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Prisma` `NextAuth` `Gemini`
-
-[💻 Source](https://github.com/aditya-fend/workspace-pro) · *Frontend Engineer*
+[💻 Source](https://github.com/aditya-fend/relayops) · *Junior Frontend Developer*
 
 ---
 
