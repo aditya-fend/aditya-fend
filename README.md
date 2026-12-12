@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Animated Nix logo" width="360">
+  <img src="assets/hero.svg" alt="Aditya Tri Susanto — Junior Frontend Developer" width="100%">
 </p>
 
 <p align="center">
