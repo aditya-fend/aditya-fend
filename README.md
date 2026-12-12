@@ -30,7 +30,7 @@ Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indone
 
 ---
 
-## 03 — Featured Project
+## 03 — Featured Projects
 
 ### RELAYOPS — Cold-chain logistics operations dashboard
 
@@ -64,6 +64,35 @@ Frontend-only operations demo built with **Next.js 16 (App Router), React 19, an
 </details>
 
 <sub>All data is synthetic. Workflow actions are local-only demos with no backend persistence and no real users.</sub>
+
+---
+
+### NilaiKita — Paid investment-learning platform
+
+<p align="center">
+  <a href="https://the-project-xi.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-the--project--xi.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+</p>
+
+Three-sided learning platform (member / coach / admin) built around the payment and access path. I designed and built it end to end: a Go (chi + pgx, raw SQL) API, a Next.js BFF, and a PostgreSQL schema.
+
+- **Billing** — subscription state machine with HMAC-SHA256 signed, idempotent webhooks; server-side pricing (client amount ignored)
+- **Access & progress** — server-side premium gate; quiz-pass threshold (score ≥ 70) drives completion
+- **Security boundary** — browser talks to the Next.js BFF only; `X-API-Secret` and `httpOnly` session stay server-side
+
+`Go` · `Next.js` · `TypeScript` · `PostgreSQL` · `chi` · `pgx`
+
+---
+
+### AI War Room — MSME cash-flow analysis (Gemini)
+
+<p align="center">
+  <a href="https://ai-war-room-aditya-fend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-ai--war--room--aditya--fend.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e"><img src="https://img.shields.io/badge/CASE_STUDY-Medium-8B949E?style=flat-square&labelColor=0D1117&logo=medium&logoColor=white" alt="Case study"></a>
+</p>
+
+A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME cash-flow blind spots, with CSV/XLSX data import and charted views. Built as a Gemini multi-agent case study (see the Medium write-up).
+
+`Next.js` · `TypeScript` · `Gemini API` · `Recharts` · `Tailwind CSS`
 
 ---
 
@@ -115,10 +144,6 @@ Frontend-only operations demo built with **Next.js 16 (App Router), React 19, an
 </p>
 
 ## 08 — Footer
-
-<p align="center">
-  <img src="assets/footer.svg" alt="" width="100%">
-</p>
 
 <div align="center">
 
