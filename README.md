@@ -20,7 +20,7 @@ Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indone
 ## 02 — Technology Stack
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Core stack: Python, FastAPI, TypeScript, Next.js, PostgreSQL, Tailwind CSS, Git, Vercel" width="100%">
+  <img src="assets/stack.svg" alt="Core stack: Python, FastAPI, PostgreSQL, Next.js, TypeScript, Tailwind CSS, Docker, Git" width="100%">
 </p>
 
 - **Backend** — Python, FastAPI, Pydantic, REST API, RBAC (14 rules, 104 pytest tests), MQTT (paho-mqtt)
