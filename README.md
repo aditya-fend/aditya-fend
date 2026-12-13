@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Aditya Tri Susanto — Junior Frontend Developer" width="100%">
+  <img src="assets/hero.svg" alt="Aditya Tri Susanto — Junior Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
@@ -11,26 +11,45 @@
 
 ## 01 — About Me
 
-Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indonesia**, and a **Junior Frontend Developer** working with React, Next.js, and TypeScript. I build clear, responsive interfaces for dashboards, data-heavy lists, and workflow tools — then verify the behavior with tests.
+Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indonesia**, and a **Junior Full-Stack Developer** working with Python (FastAPI), TypeScript (Next.js), and PostgreSQL. I build web applications end-to-end — from database design and REST APIs to frontend and deployment — then verify the behavior with tests.
 
-**Open to remote opportunities.**
+**Open to on-site & remote opportunities.**
 
 ---
 
 ## 02 — Technology Stack
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Core stack: React, Next.js, TypeScript, Tailwind CSS, Base UI, Git, Vercel" width="100%">
+  <img src="assets/stack.svg" alt="Core stack: Python, FastAPI, TypeScript, Next.js, PostgreSQL, Tailwind CSS, Git, Vercel" width="100%">
 </p>
 
-- **Frontend** — React 19, Next.js 16 (App Router, React Compiler), TypeScript 6 (strict)
-- **Styling / UI** — Tailwind CSS 4, Base UI, shadcn, Lucide
-- **Testing** — Node.js test runner · 21 passing unit tests
-- **Workflow** — pnpm, ESLint, Git/GitHub, Vercel
+- **Backend** — Python, FastAPI, Pydantic, REST API, RBAC (14 rules, 104 pytest tests), MQTT (paho-mqtt)
+- **Database** — PostgreSQL 16 (exclusion constraints, NUMERIC(12,2) invariants, btree_gist)
+- **Frontend** — TypeScript 6 (strict), Next.js 16 (App Router), React 19, Tailwind CSS 4
+- **Testing** — 104 pytest tests (backend) · 21 unit tests (frontend)
+- **Ops** — NixOS, systemd, nginx, Docker Compose, Git/GitHub, Vercel
 
 ---
 
 ## 03 — Featured Projects
+
+### GRIYAOPS — Hotel Operations System (featured)
+
+<p align="center">
+  <a href="https://youtu.be/PENWTeYXP_c"><img src="https://img.shields.io/badge/DEMO_VIDEO-YouTube-FF0000?style=flat-square&labelColor=0D1117&logo=youtube&logoColor=white" alt="Demo video"></a>
+  <a href="https://github.com/aditya-fend/griya-ops"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/griya-ops-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
+</p>
+
+Full-stack internal hotel operations system: reservations, guest folios (service charge + PB1 tax math), POS, staff shifts, night audit reports, and IoT room status via MQTT.
+
+- **Data integrity** — 7-table PostgreSQL schema with `btree_gist EXCLUDE` (anti-double-booking at DB level), `NUMERIC(12,2)` money invariants, void-not-delete on charges
+- **RBAC & audit** — 14 resource × action × role rules enforced in FastAPI dependencies; `audit_logs` with PII redaction; 104 pytest tests
+- **Frontend** — 8-page Next.js UI with loading/empty/error states, responsive layout
+- **Deployment** — Declarative NixOS (PostgreSQL, Mosquitto, nginx, systemd) + Docker Compose
+
+`Python` · `FastAPI` · `PostgreSQL` · `Next.js` · `TypeScript` · `NixOS` · `MQTT`
+
+---
 
 ### RELAYOPS — Cold-chain logistics operations dashboard
 
@@ -125,9 +144,9 @@ A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME ca
 
 ## 06 — Currently Exploring
 
-- **Next.js App Router depth** — Server/Client boundaries, route-level state patterns, and React Compiler in real UI flows.
-- **Accessible component composition** — building reusable UI with Base UI / shadcn patterns and keyboard-friendly behavior.
-- **Frontend testing habits** — strengthening unit-test coverage around state, filtering, and workflow logic.
+- **Backend depth** — FastAPI patterns, RBAC design, and PostgreSQL schema constraints in real systems.
+- **Deployment** — NixOS declarative config, systemd service management, and nginx routing.
+- **Frontend testing** — strengthening coverage around state, filtering, and workflow logic with Node.js test runner.
 
 ---
 
@@ -162,4 +181,4 @@ A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME ca
 
 </div>
 
-<p align="center"><sub>Junior Frontend Developer · React · Next.js · TypeScript</sub></p>
+<p align="center"><sub>Junior Full-Stack Developer · Python · FastAPI · TypeScript · Next.js · PostgreSQL</sub></p>
