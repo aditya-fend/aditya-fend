@@ -36,7 +36,7 @@ Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indone
 ### GRIYAOPS — Hotel Operations System (featured)
 
 <p align="center">
-  <a href="https://youtu.be/PENWTeYXP_c"><img src="https://img.shields.io/badge/DEMO_VIDEO-YouTube-FF0000?style=flat-square&labelColor=0D1117&logo=youtube&logoColor=white" alt="Demo video"></a>
+  <a href="https://youtu.be/PENWTeYXP_c"><img src="https://img.shields.io/badge/DEMO_VIDEO-Watch_on_YouTube-FF0000?style=flat-square&labelColor=0D1117" alt="Demo video"></a>
   <a href="https://github.com/aditya-fend/griya-ops"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/griya-ops-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
 </p>
 
@@ -52,12 +52,6 @@ Full-stack internal hotel operations system: reservations, guest folios (service
 ---
 
 ### RELAYOPS — Cold-chain logistics operations dashboard
-
-<p align="center">
-  <a href="https://relayops-ten.vercel.app">
-    <img src="https://raw.githubusercontent.com/aditya-fend/relayops/main/docs/screenshots/overview.png" alt="RELAYOPS overview dashboard: shipment metrics, active shipments, and incident feed" width="100%">
-  </a>
-</p>
 
 <p align="center">
   <a href="https://relayops-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-relayops--ten.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
