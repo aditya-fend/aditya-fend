@@ -33,7 +33,25 @@ Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indone
 
 ## 03 — Featured Projects
 
-### GRIYAOPS — Hotel Operations System (featured)
+### TRACKED-DOCS — Tracked-PDF Sharing Proof (featured)
+
+<p align="center">
+  <a href="https://tracked-docs.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-tracked--docs.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/aditya-fend/tracked-docs"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/tracked-docs-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
+  <a href="https://github.com/aditya-fend/tracked-docs/blob/main/docs/ai-verification.md"><img src="https://img.shields.io/badge/AI_VERIFICATION_LOG-docs--ai--verification-8B949E?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="AI verification log"></a>
+</p>
+
+Proof project built for a SendNow application: a vertical slice of tracked-PDF sharing. Owners sign up, upload a PDF (≤3 MiB, stored in Postgres), and create tracked links with optional expiry and passcode. Viewers open a token URL, pass a server-side passcode gate, and read the PDF rendered page by page. The owner sees total views, unique visitors, pages seen, average time per page, and recent views.
+
+- **Security boundary** — only SHA-256 hashes of link tokens are stored; passcodes use salted scrypt. Owner isolation is enforced: another owner's documents, links, and analytics all return uniform `404`.
+- **Data integrity** — real Postgres schema with foreign keys and database-level constraints; manual SQL migrations.
+- **Verification** — 37 Vitest integration tests against real Postgres, a Playwright smoke test for the full owner → upload → passcode link → viewer → page events → analytics flow, and a written AI verification log documenting six real issues caught during the build, including two security-relevant input bugs and a production hydration mismatch.
+
+`Next.js 16` · `TypeScript` · `PostgreSQL` · `pdfjs-dist` · `Vitest` · `Playwright`
+
+---
+
+### GRIYAOPS — Hotel Operations System
 
 <p align="center">
   <a href="https://youtu.be/PENWTeYXP_c"><img src="https://img.shields.io/badge/DEMO_VIDEO-Watch_on_YouTube-FF0000?style=flat-square&labelColor=0D1117" alt="Demo video"></a>
