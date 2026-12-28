@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Aditya Tri Susanto — Junior Full-Stack Developer" width="100%">
+  <img src="assets/hero.svg" alt="Aditya Tri Susanto — Frontend Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -11,65 +11,68 @@
 
 ## 01 — About Me
 
-Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indonesia**, and a **Junior Full-Stack Developer** working with Python (FastAPI), TypeScript (Next.js), and PostgreSQL. I build web applications end-to-end — from database design and REST APIs to frontend and deployment — then verify the behavior with tests.
+Computer Science student at **Universitas An Nuur**, based in **Grobogan, Indonesia (GMT+7)**. I'm a **Frontend Engineer** building accessible, responsive interfaces with **React, TypeScript, and Tailwind CSS** — design tokens, reusable components, explicit UI states, and visual QA down to the pixel. I verify behavior with Vitest, Playwright, and axe-core, and I also work full-stack when a product needs the backend behind the interface.
 
-**Open to on-site & remote opportunities.**
+**Open to remote frontend opportunities (GMT+7).**
 
 ---
 
-## 02 — Technology Stack
+## 02 — Frontend Stack
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Core stack: Python, FastAPI, PostgreSQL, Next.js, TypeScript, Tailwind CSS, Docker, Git" width="100%">
+  <img src="assets/stack.svg" alt="Frontend stack: React, Next.js, TypeScript, Tailwind CSS, Storybook, Playwright, axe-core, Git" width="100%">
 </p>
 
-- **Backend** — Python, FastAPI, Pydantic, REST API, RBAC (14 rules, 104 pytest tests), MQTT (paho-mqtt)
-- **Database** — PostgreSQL 16 (exclusion constraints, NUMERIC(12,2) invariants, btree_gist)
-- **Frontend** — TypeScript 6 (strict), Next.js 16 (App Router), React 19, Tailwind CSS 4
-- **Testing** — 104 pytest tests (backend) · 21 unit tests (frontend)
-- **Ops** — NixOS, systemd, nginx, Docker Compose, Git/GitHub, Vercel
+- **Frontend** — React 19, Next.js 16 (App Router), Astro 7, TypeScript (strict), Tailwind CSS 4, HTML5/CSS3
+- **Design Systems & UI** — design tokens, reusable components, Storybook, Base UI, shadcn/ui, Lucide, CSS variables, light/dark themes, 8px grid, contrast ratios
+- **Accessibility** — semantic HTML, ARIA, keyboard navigation, focus trap and return, aria-live, skip links, visible focus, `prefers-reduced-motion`, axe-core
+- **Testing & Delivery** — Vitest, Playwright + axe, Node.js test runner, ESLint, Prettier, Git/GitHub, GitHub Actions CI, Vercel
+- **Backend when needed** — Python (FastAPI), Go (chi, pgx), PostgreSQL, Prisma, MySQL
 
 ---
 
 ## 03 — Featured Projects
 
-### TRACKED-DOCS — Tracked-PDF Sharing Proof (featured)
+### Clinical Intake UI — Accessible Component Library (featured)
 
 <p align="center">
-  <a href="https://tracked-docs.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-tracked--docs.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
-  <a href="https://github.com/aditya-fend/tracked-docs"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/tracked-docs-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
-  <a href="https://github.com/aditya-fend/tracked-docs/blob/main/docs/ai-verification.md"><img src="https://img.shields.io/badge/AI_VERIFICATION_LOG-docs--ai--verification-8B949E?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="AI verification log"></a>
+  <a href="https://clinical-intake-ui.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-clinical--intake--ui.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live app"></a>
+  <a href="https://clinical-intake-storybook.vercel.app"><img src="https://img.shields.io/badge/STORYBOOK-storybook.vercel.app-FF4785?style=flat-square&labelColor=0D1117&logo=storybook&logoColor=white" alt="Storybook"></a>
+  <a href="https://github.com/aditya-fend/clinical-intake-ui"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/clinical--intake--ui-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
 </p>
 
-Proof project built for a SendNow application: a vertical slice of tracked-PDF sharing. Owners sign up, upload a PDF (≤3 MiB, stored in Postgres), and create tracked links with optional expiry and passcode. Viewers open a token URL, pass a server-side passcode gate, and read the PDF rendered page by page. The owner sees total views, unique visitors, pages seen, average time per page, and recent views.
+A governed clinical-intake component library and operations console: consent capture, escalation, review states, audit trail, and a multi-step intake wizard.
 
-- **Security boundary** — only SHA-256 hashes of link tokens are stored; passcodes use salted scrypt. Owner isolation is enforced: another owner's documents, links, and analytics all return uniform `404`.
-- **Data integrity** — real Postgres schema with foreign keys and database-level constraints; manual SQL migrations.
-- **Verification** — 37 Vitest integration tests against real Postgres, a Playwright smoke test for the full owner → upload → passcode link → viewer → page events → analytics flow, and a written AI verification log documenting six real issues caught during the build, including two security-relevant input bugs and a production hydration mismatch.
+- **Component system** — 10+ reusable React components with explicit state contracts (Button, form fields, ConsentModal, EscalationBanner, AuditLogViewer, IntakeForm, Toast, Skeleton, EmptyState) and Storybook stories covering every state.
+- **Design tokens** — single source of truth (`design-tokens.json` → CSS variables for light/dark), with every semantic color pair contrast-checked at 4.5:1 for text and 3:1 for UI.
+- **Accessibility** — zero serious or critical axe-core violations across 3 routes and 10 stories at desktop and mobile viewports; focus trap and focus return, aria-live status, labelled controls, responsive down to 320px.
+- **Verification** — 125 Vitest tests and Playwright + axe-core E2E on Chromium and mobile-chrome; a Zod-validated API route returns field-level 422 errors.
 
-`Next.js 16` · `TypeScript` · `PostgreSQL` · `pdfjs-dist` · `Vitest` · `Playwright`
+`Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS 4` · `Storybook 8` · `Vitest` · `Playwright` · `axe-core`
 
 ---
 
-### GRIYAOPS — Hotel Operations System
+### AltBoard — Accessible Alternatives Directory
 
 <p align="center">
-  <a href="https://youtu.be/PENWTeYXP_c"><img src="https://img.shields.io/badge/DEMO_VIDEO-Watch_on_YouTube-FF0000?style=flat-square&labelColor=0D1117" alt="Demo video"></a>
-  <a href="https://github.com/aditya-fend/griya-ops"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/griya-ops-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
+  <a href="https://altboard-five.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-altboard--five.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://altboard-five.vercel.app/case-study/"><img src="https://img.shields.io/badge/CASE_STUDY-card%20rebuild%20notes-1F6FEB?style=flat-square&labelColor=0D1117" alt="Case study"></a>
+  <a href="https://github.com/aditya-fend/altboard"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/altboard-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
 </p>
 
-Full-stack internal hotel operations system: reservations, guest folios (service charge + PB1 tax math), POS, staff shifts, night audit reports, and IoT room status via MQTT.
+A fast, accessible alternatives directory built with **Astro 7, React 19 islands, and Tailwind CSS 4**.
 
-- **Data integrity** — 7-table PostgreSQL schema with `btree_gist EXCLUDE` (anti-double-booking at DB level), `NUMERIC(12,2)` money invariants, void-not-delete on charges
-- **RBAC & audit** — 14 resource × action × role rules enforced in FastAPI dependencies; `audit_logs` with PII redaction; 104 pytest tests
-- **Frontend** — 8-page Next.js UI with loading/empty/error states, responsive layout
-- **Deployment** — Declarative NixOS (PostgreSQL, Mosquitto, nginx, systemd) + Docker Compose
+- **Static-first** — product detail pages ship zero JavaScript (9.0 KB transfer); only the filter board and submit form hydrate.
+- **Complete states** — URL-synced search, category, and sort filters; live result count; empty state with reset; light/dark tokens.
+- **Accessible form** — labelled fields, `aria-invalid`, linked errors, focus on the first invalid field, and a demo success state.
+- **Card case study** — card design rebuilt from an AltHunt board card in plain HTML/CSS first, with before/after screenshots and deliberate deviations documented.
+- **Verification** — 14 Vitest tests; 0 axe-core violations across 32 light/dark checks from 320 to 1280px; Lighthouse 100/100/100/100 (mobile and desktop lab runs).
 
-`Python` · `FastAPI` · `PostgreSQL` · `Next.js` · `TypeScript` · `NixOS` · `MQTT`
+`Astro 7` · `React 19` · `TypeScript 6` · `Tailwind CSS 4` · `Vitest` · `Playwright` · `axe-core`
 
 ---
 
-### RELAYOPS — Cold-chain logistics operations dashboard
+### RELAYOPS — Cold-Chain Logistics Operations Dashboard
 
 <p align="center">
   <a href="https://relayops-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-relayops--ten.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
@@ -81,55 +84,37 @@ Frontend-only operations demo built with **Next.js 16 (App Router), React 19, an
 - **Shipments** — searchable/filterable list with URL-synced state
 - **Incidents** — workflow demos (status transitions, notes, owner assignment)
 - **Audit timeline** — synthetic event history for traceability
-- **Quality** — 21 passing unit tests (Node.js test runner)
+- **Quality** — semantic landmarks, skip link, mobile drawer, labelled controls, keyboard navigation, visible focus, loading/empty/error states, 21 passing unit tests
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Base UI` · `Lucide`
 
-<details>
-  <summary><strong>Interaction preview (recorded from the local app)</strong></summary>
-  <br>
-  <p align="center">
-    <img src="assets/project/relayops-preview.gif" alt="Recorded interaction preview of the RELAYOPS dashboard: navigating shipments, filtering, and opening incident detail" width="100%">
-  </p>
-  <sub>Recorded locally from the running RELAYOPS app (Next.js dev server) and converted to GIF.</sub>
-</details>
+---
 
-<sub>All data is synthetic. Workflow actions are local-only demos with no backend persistence and no real users.</sub>
+### YO AI Labs Portfolio — Spec-Driven UI
+
+<p align="center">
+  <a href="https://yo-ai-labs-portfolio.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-yo--ai--labs--portfolio.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/aditya-fend/yo-ai-labs-portfolio"><img src="https://img.shields.io/badge/SOURCE-aditya--fend/yo--ai--labs--portfolio-1F6FEB?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="Source code"></a>
+</p>
+
+A portfolio-as-artifact with a spec-driven UI (20px padding, 14px radius, 8px grid, contrast of 4.5:1 or higher, state changes of 300ms or less) and an interactive Canvas 2D + SVG lab with no animation library. Three Vitest suites enforce invariants (particle cap, rAF/listener cleanup on unmount, data contracts), and GitHub Actions CI runs lint, tests, and build.
+
+`Next.js 16` · `React 19` · `TypeScript (strict)` · `Tailwind CSS 4` · `Canvas 2D` · `SVG` · `Vitest`
 
 ---
 
-### NilaiKita — Paid investment-learning platform
+### More work (full-stack & product)
 
-<p align="center">
-  <a href="https://the-project-xi.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-the--project--xi.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
-</p>
-
-Three-sided learning platform (member / coach / admin) built around the payment and access path. I designed and built it end to end: a Go (chi + pgx, raw SQL) API, a Next.js BFF, and a PostgreSQL schema.
-
-- **Billing** — subscription state machine with HMAC-SHA256 signed, idempotent webhooks; server-side pricing (client amount ignored)
-- **Access & progress** — server-side premium gate; quiz-pass threshold (score ≥ 70) drives completion
-- **Security boundary** — browser talks to the Next.js BFF only; `X-API-Secret` and `httpOnly` session stay server-side
-
-`Go` · `Next.js` · `TypeScript` · `PostgreSQL` · `chi` · `pgx`
-
----
-
-### AI War Room — MSME cash-flow analysis (Gemini)
-
-<p align="center">
-  <a href="https://ai-war-room-aditya-fend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-ai--war--room--aditya--fend.vercel.app-238636?style=flat-square&labelColor=0D1117&logo=vercel&logoColor=white" alt="Live demo"></a>
-  <a href="https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e"><img src="https://img.shields.io/badge/CASE_STUDY-Medium-8B949E?style=flat-square&labelColor=0D1117&logo=medium&logoColor=white" alt="Case study"></a>
-</p>
-
-A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME cash-flow blind spots, with CSV/XLSX data import and charted views. Built as a Gemini multi-agent case study (see the Medium write-up).
-
-`Next.js` · `TypeScript` · `Gemini API` · `Recharts` · `Tailwind CSS`
+- **TRACKED-DOCS** — tracked-PDF sharing proof: Next.js 16, TypeScript, PostgreSQL, SHA-256/scrypt, 37 Vitest integration tests, Playwright smoke test. [Live](https://tracked-docs.vercel.app) · [Source](https://github.com/aditya-fend/tracked-docs)
+- **GRIYAOPS** — hotel operations system: Next.js UI with loading/empty/error states, FastAPI + PostgreSQL backend, 104 pytest tests. [Source](https://github.com/aditya-fend/griya-ops) · [Demo video](https://youtu.be/PENWTeYXP_c)
+- **NilaiKita** — paid investment-learning platform behind a Next.js BFF and Go API. [Live](https://the-project-xi.vercel.app)
+- **AI War Room** — Gemini multi-agent cash-flow dashboard for MSMEs. [Live](https://ai-war-room-aditya-fend.vercel.app/) · [Case study](https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e)
 
 ---
 
 ## 04 — Technical Writing
 
-- [How We Built War Room AI: Helping MSMEs See Their Cash Situation](https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e) — a Gemini multi-agent case study on eliminating the MSME cash-flow blind spot.  
+- [How We Built War Room AI: Helping MSMEs See Their Cash Situation](https://medium.com/@adityaportfolio3/how-we-built-war-room-ai-eliminating-the-msme-cash-flow-blind-spot-using-gemini-multi-agent-ca932870361e) — a Gemini multi-agent case study on eliminating the MSME cash-flow blind spot.
   <sub>`AI` `Finance` · 4 min read</sub>
 
 ---
@@ -150,21 +135,20 @@ A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME ca
   </picture>
 </p>
 
-<sub>Streak card is live from streak-stats.demolab.com. The contribution snake is generated from real GitHub contribution data by <code>.github/workflows/snake.yml</code> (Platane/snk) and will appear after the workflow runs once on GitHub.</sub>
-
 ---
 
 ## 06 — Currently Exploring
 
-- **Backend depth** — FastAPI patterns, RBAC design, and PostgreSQL schema constraints in real systems.
-- **Deployment** — NixOS declarative config, systemd service management, and nginx routing.
-- **Frontend testing** — strengthening coverage around state, filtering, and workflow logic with Node.js test runner.
+- **Frontend performance** — Core Web Vitals, Lighthouse before/after, font and image loading, layout-shift fixes.
+- **Astro islands** — static-first pages with selective hydration, and when JavaScript is not needed.
+- **Visual QA** — browser developer tools, responsive checks from 320px, and before/after comparisons.
+- **Accessibility** — manual keyboard checks alongside automated axe-core gates.
 
 ---
 
 ## 07 — Contact
 
-**Open to remote opportunities — let's build something useful together.**
+**Open to remote frontend opportunities — let's build something useful together.**
 
 <p align="center">
   <a href="https://github.com/aditya-fend"><img src="https://img.shields.io/badge/GITHUB-aditya--fend-3FB950?style=flat-square&labelColor=0D1117&logo=github&logoColor=white" alt="GitHub"></a>
@@ -174,23 +158,4 @@ A Next.js app that uses the Gemini API (`@google/genai`) to help surface MSME ca
   <a href="https://medium.com/@adityaportfolio3"><img src="https://img.shields.io/badge/MEDIUM-@adityaportfolio3-8B949E?style=flat-square&labelColor=0D1117&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
 
-## 08 — Footer
-
-<div align="center">
-
-```text
-▄▄▄      ▓█████▄  ██▓▄▄▄█████▓▓██   ██▓ ▄▄▄           █████▒▓█████  ███▄    █ ▓█████▄ 
-▒████▄    ▒██▀ ██▌▓██▒▓  ██▒ ▓▒ ▒██  ██▒▒████▄       ▓██   ▒ ▓█   ▀  ██ ▀█   █ ▒██▀ ██▌
-▒██  ▀█▄  ░██   █▌▒██▒▒ ▓██░ ▒░  ▒██ ██░▒██  ▀█▄     ▒████ ░ ▒███   ▓██  ▀█ ██▒░██   █▌
-░██▄▄▄▄██ ░▓█▄   ▌░██░░ ▓██▓ ░   ░ ▐██▓░░██▄▄▄▄██    ░▓█▒  ░ ▒▓█  ▄ ▓██▒  ▐▌██▒░▓█▄   ▌
- ▓█   ▓██▒░▒████▓ ░██░  ▒██▒ ░   ░ ██▒▓░ ▓█   ▓██▒   ░▒█░    ░▒████▒▒██░   ▓██░░▒████▓ 
- ▒▒   ▓▒█░ ▒▒▓  ▒ ░▓    ▒ ░░      ██▒▒▒  ▒▒   ▓▒█░    ▒ ░    ░░ ▒░ ░░ ▒░   ▒ ▒  ▒▒▓  ▒ 
-  ▒   ▒▒ ░ ░ ▒  ▒  ▒ ░    ░     ▓██ ░▒░   ▒   ▒▒ ░    ░       ░ ░  ░░ ░░   ░ ▒░ ░ ▒  ▒ 
-  ░   ▒    ░ ░  ░  ▒ ░  ░       ▒ ▒ ░░    ░   ▒       ░ ░       ░      ░   ░ ░  ░ ░  ░ 
-      ░  ░   ░     ░            ░ ░           ░  ░              ░  ░         ░    ░    
-           ░                    ░ ░                                             ░      
-```
-
-</div>
-
-<p align="center"><sub>Junior Full-Stack Developer · Python · FastAPI · TypeScript · Next.js · PostgreSQL</sub></p>
+<p align="center"><sub>Frontend Engineer · React · TypeScript · Tailwind CSS · Accessibility</sub></p>
